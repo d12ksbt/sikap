@@ -1,7 +1,7 @@
 {
-  "name": "SPPS - Sistem Pembinaan Perilaku Siswa",
-  "short_name": "SPPS",
-  "description": "Sistem Pembinaan Perilaku Siswa SMK Negeri 1 Mondokan",
+  "name": "SIKAP - Sistem Pembinaan & PPKSP",
+  "short_name": "SIKAP",
+  "description": "SIKAP - Sistem Informasi Kesiswaan, Pembinaan & PPKSP SMK Negeri 1 Mondokan",
   "id": "./",
   "start_url": "./",
   "scope": "./",

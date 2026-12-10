@@ -1,5 +1,5 @@
-const CACHE_NAME = 'spps-pwa-v2.1';
-const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE_NAME = 'sikap-pwa-v3.1';
+const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './logo.png', './logo-smk.png', './kop.png', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
